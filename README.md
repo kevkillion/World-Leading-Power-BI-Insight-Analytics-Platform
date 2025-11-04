@@ -1,6 +1,6 @@
 # 🌍 World-Leading Power BI Insight & Analytics Platform  
 **Repository:** `powerbi-insight-ai-platform`  
-**Powered by:** Power BI | AI Integration | Python | Databricks | PMG Analytics  
+**Powered by:** Power BI | AI Integration | Python | Databricks  
 
 ![Power BI AI Analytics Dashboard](docs/PowerBI_AI_Analytics_Platform.png)
 
@@ -84,7 +84,7 @@ Visualises:
 ---
 
 ## 🧩 Success Story  
-Delivered a **world-leading decision engine** used across PMG client portfolios — transforming how brands unify data and strategy.  
+Delivered a **world-leading decision engine** used across client portfolios — transforming how brands unify data and strategy.  
 The platform:
 - Reduced insight turnaround time by **70%+**  
 - Automated detection of creative fatigue and performance decay  
