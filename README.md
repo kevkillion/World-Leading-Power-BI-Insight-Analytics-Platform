@@ -39,9 +39,9 @@ The platform delivers a fully unified view of marketing performance by combining
 | Layer | Tools & Function | Description |
 |-------|------------------|-------------|
 | **Data Layer** | Databricks, BigQuery, Power Automate | Connects live marketing, CRM, and business data via APIs and automated ingestion pipelines. |
-| **Transformation Layer** | Python, DAX, AI Models | Cleanses, enriches, and applies statistical modelling to raw data for insight readiness. |
-| **Insight Layer** | Power BI | Presents unified dashboards visualising ROI, trends, audience fatigue, and creative performance. |
-| **AI Layer** | Python (scikit-learn, PyTorch) | Enables trend detection, creative wear-out modelling, and competitor dampening simulations. |
+| **Transformation Layer** | Python, SQL, DAX, Calculationn Groups | Cleanses, enriches, and applies statistical modelling to raw data for insight readiness. |
+| **Insight Layer** | Power BI, Python BI | Presents unified dashboards visualising ROI, trends, audience fatigue, and creative performance. |
+| **AI Layer** | Python (OpenAI, Zapier, Apify) | Enables trend detection, creative wear-out modelling, and competitor dampening simulations. |
 | **Delivery Layer** | Power BI Service, Teams | Automates report refreshes, sends key updates, and integrates with planning and decision workflows. |
 
 ---
